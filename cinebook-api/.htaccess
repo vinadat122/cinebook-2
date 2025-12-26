@@ -1,0 +1,23 @@
+RewriteEngine On
+
+# =========================
+# CORS at Apache level
+# =========================
+<IfModule mod_headers.c>
+  Header always set Access-Control-Allow-Origin "*"
+  Header always set Access-Control-Allow-Methods "GET, POST, OPTIONS"
+  Header always set Access-Control-Allow-Headers "Content-Type, Authorization"
+</IfModule>
+
+# =========================
+# Preflight OPTIONS
+# =========================
+RewriteCond %{REQUEST_METHOD} OPTIONS
+RewriteRule ^api/(.*)$ - [R=200,L]
+
+# =========================
+# API Routes
+# =========================
+RewriteRule ^api/movies/([0-9]+)$ api/movies/index.php?id=$1 [L,QSA]
+RewriteRule ^api/cinemas$ api/cinemas/index.php [L,QSA]
+RewriteRule ^api/showtimes$ api/showtimes/index.php [L,QSA]

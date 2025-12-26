@@ -1,0 +1,38 @@
+<<<<<<< HEAD
+# node
+node_modules/
+=======
+# frontend
+CineBook/node_modules/
+CineBook/dist/
+
+# backend
+cinebook-api/node_modules/
+cinebook-api/config/database.php
+>>>>>>> 0e85595 (Init Cinebook frontend + backend)
+
+# env
+.env
+.env.local
+
+<<<<<<< HEAD
+# build
+dist/
+build/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# PHP
+cinebook-api/vendor/
+cinebook-api/config/database.php
+=======
+# OS
+.DS_Store
+Thumbs.db
+>>>>>>> 0e85595 (Init Cinebook frontend + backend)
